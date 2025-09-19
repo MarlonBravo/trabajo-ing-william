@@ -1,0 +1,14 @@
+{
+  "name": "claseweb",
+  "version": "1.0.0",
+  "description": "Ejemplo Express Ada Lovelace",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
